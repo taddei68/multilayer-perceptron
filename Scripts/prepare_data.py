@@ -379,7 +379,7 @@ def main():
     for sample_index, true_label, predicted_label, probability in training_result["sample_predictions"]:
         print(
             f"Example {sample_index}: true={LABEL_NAMES[true_label]}, "
-            f"predicted={LABEL_NAMES[predicted_label]}, probability={probability:.4f}"
+            f"predicted={LABEL_NAMES[predicted_label]}, P(im)={probability:.4f}"
         )
 
 
