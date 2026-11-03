@@ -1,0 +1,55 @@
+# 06 - DNN Assignment
+
+A multilayer perceptron (MLP) is one of the simplest neural networks, built by stacking layers of perceptrons. Each neuron computes a weighted sum of its inputs, adds a bias, and passes the result through a non-linear activation function.
+
+In the last assignment, you implemented the forward pass of an MLP and experimented with different activation functions. In this assignment, you will extend your implementation to include a loss function, backpropagation, and evaluation.
+
+The goal is to understand how neural networks learn: by computing error signals, propagating them backwards through the network, and adjusting weights to reduce the error. 【1-681677】
+
+## Dataset: E. coli
+
+- The dataset contains 8 numerical features extracted from protein sequences.
+- Each protein is labeled with its cellular localization site (e.g., cytoplasm, periplasm, outer membrane).
+- Only use `cp` and `im` for this task.
+
+Dataset can be found under modules in Canvas.
+
+- Features: columns 2–8 (the first column is an ID, the last column is the class label).
+- Labels: categorical values (you will need to map them to integers). 【1-681677】
+
+## Tasks
+
+### 1. Loss Function
+
+- Implement a binary cross-entropy (BCE) loss function.
+- Verify that:
+  - The loss is low when predictions are correct.
+  - The loss is higher when predictions are wrong. 【1-681677】
+
+### 2. Backpropagation
+
+- Derive and implement the weight updates for both the hidden layer and output layer.
+- Use the chain rule to propagate the error backwards through the network.
+- Update the weights and biases with stochastic gradient descent (SGD). 【1-681677】
+
+### 3. Training
+
+- Initialize weights randomly.
+- For multiple epochs:
+  - Run forward pass
+  - Compute the loss
+  - Backpropagate the error
+  - Update the weights
+- Print the loss regularly (e.g., every 100 epochs) to show learning progress. 【1-681677】
+
+### 4. Evaluation
+
+- After training, evaluate the model on the dataset.
+- Report the classification accuracy.
+- Show a few predictions alongside their true labels. 【1-681677】
+
+## Notes
+
+The forward pass and activation functions were part of the previous assignment.
+
+In this assignment, focus on the loss, backpropagation, training loop, and evaluation. 【1-681677】

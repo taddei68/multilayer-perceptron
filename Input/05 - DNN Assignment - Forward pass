@@ -1,0 +1,83 @@
+# 05 - DNN Assignment
+
+A multilayer perceptron (MLP) is one of the simplest neural networks, built by stacking layers of perceptrons. Each neuron computes a weighted sum of its inputs, adds a bias, and passes the result through a non-linear activation function.
+
+In this assignment, you will implement a small MLP from scratch in Python, without using PyTorch, TensorFlow, or other deep learning libraries.
+
+The goal is to understand the building blocks that make up modern neural networks:
+
+- Forward pass
+- Activation functions
+- Error calculation
+- Weight updates
+
+---
+
+# Dataset: E. coli
+
+- The dataset contains 8 numerical features extracted from protein sequences.
+- Each protein is labeled with its cellular localization site (e.g., cytoplasm, periplasm, outer membrane).
+- Only use `cp` and `im` for this task.
+
+Dataset can be found under Modules in Canvas.
+
+## Data Format
+
+### Features
+
+- Columns 2-8
+- The first column is an ID
+- The last column is the class label
+
+### Labels
+
+- Categorical values
+- You will need to map them to integers or one-hot encodings
+
+---
+
+# Tasks
+
+## 1. Data Preparation
+
+- Load the dataset into Python (CSV or text parsing).
+- Normalize the features (e.g., min-max scaling or z-score normalization).
+- Encode the categorical class labels as integers or one-hot vectors.
+- Use only the two classes:
+  - `cp`
+  - `im`
+
+---
+
+## 2. Forward Pass
+
+Write code that computes the output of:
+
+### Single Neuron
+
+- Dot product
+- Bias addition
+- Activation function
+
+### Hidden Layer
+
+- A full hidden layer of neurons
+
+### Output Layer
+
+- Produces a prediction
+
+### Verification
+
+- Test your forward pass with fixed weights to verify that it works correctly.
+
+---
+
+## 3. Activation Functions
+
+Implement at least two activation functions:
+
+### Sigmoid
+
+```python
+f(x) = 1 / (1 + e^(-x))
