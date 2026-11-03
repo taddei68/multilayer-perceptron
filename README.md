@@ -82,6 +82,7 @@ data and output paths relative to their own files.
 - `Documents/DNN_Forward_Pass_Hand_In.pdf` — forward-pass hand-in with activation plots
 - `Documents/DNN_Backprop_Hand_In.pdf` — backpropagation hand-in with training accuracy
 - `Documents/` — hand-in PDFs, editable Markdown sources, and detailed forward-pass notes
-- `Output/` — generated activation/loss plots and supporting backprop report
+- `Output/` — generated activation and loss plots
+- `Documents/06 - Backprop Assignment Report.md` — detailed backprop assignment report
 - `Plan/` — project plan
 - `Journal/` — local project notes

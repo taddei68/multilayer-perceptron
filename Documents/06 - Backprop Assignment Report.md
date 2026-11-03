@@ -2,7 +2,7 @@
 
 ## Scope
 
-This report extends the forward-pass MLP to include the learning step requested in the next assignment. The model keeps the same data pipeline, hidden-layer structure, and output neuron from the previous task, but now adds a loss function, the error signal for backpropagation, and stochastic gradient descent (SGD) updates.
+This report documents the backpropagation assignment, extending the forward-pass MLP with a loss function, the error signal for backpropagation, and stochastic gradient descent (SGD) updates.
 
 The project is still implemented from scratch in pure Python, without PyTorch, TensorFlow, or other deep-learning frameworks. It uses the E. coli dataset filtered to the `cp` and `im` classes and the same seven numerical features used in the forward-pass version.
 
@@ -130,7 +130,7 @@ The training run was verified on the project environment. The observed output wa
 
 The learning curve below shows the same trend visually over all 200 epochs.
 
-![Training loss curve over 200 epochs](loss_curve.png)
+![Training loss curve over 200 epochs](../Output/loss_curve.png)
 
 This is the key learning signal for the assignment: the loss decreases steadily over time, and the final model reaches very high accuracy on the training data. The evaluation metrics section also highlights why reporting accuracy alone can be misleading when class frequencies are uneven.
 
