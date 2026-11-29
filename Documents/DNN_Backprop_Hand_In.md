@@ -31,3 +31,5 @@ In this assignment I extended the forward pass so the network can learn from its
 ## Tools
 
 The project was tested with Python 3.14.7 on Windows. The neural-network calculations use Python's standard library; Matplotlib generates the loss plot. Coding agent used: GitHub Copilot (Copilot SDK in VS Code).
+
+Source code: https://github.com/taddei68/multilayer-perceptron.git

@@ -33,3 +33,5 @@ This assignment helped me understand how a neural network turns input features i
 ## Tools
 
 The project was tested with Python 3.14.7 on Windows. The MLP calculations use Python's standard library; Matplotlib generates the activation plots. Coding agent used: GitHub Copilot (Copilot SDK in VS Code).
+
+Source code: https://github.com/taddei68/multilayer-perceptron.git
